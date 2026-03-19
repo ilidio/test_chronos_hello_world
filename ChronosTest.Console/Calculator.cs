@@ -8,6 +8,10 @@ public class Calculator
     /// <param name="a">The first number.</param>
     /// <param name="b">The second number.</param>
     /// <returns>The sum of a and b.</returns>
+    public double Add(double a, double b) {
+        return a + b;
+    }
+
     public int Add(int a, int b)
     {
         Console.WriteLine($"Adding {a} and {b}");
