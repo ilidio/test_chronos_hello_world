@@ -27,4 +27,9 @@ public class Calculator
     {
         return a * b;
     }
+
+    public double Power(double x, double y)
+    {
+        return Math.Pow(x, y);
+    }
 }
