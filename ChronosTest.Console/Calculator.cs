@@ -10,6 +10,7 @@ public class Calculator
     /// <returns>The sum of a and b.</returns>
     public int Add(int a, int b)
     {
+        Console.WriteLine($"Adding {a} and {b}");
         return a + b;
     }
 
