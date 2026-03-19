@@ -2,6 +2,12 @@ namespace ChronosTest.Console;
 
 public class Calculator
 {
+    /// <summary>
+    /// Adds two integers together.
+    /// </summary>
+    /// <param name="a">The first number.</param>
+    /// <param name="b">The second number.</param>
+    /// <returns>The sum of a and b.</returns>
     public int Add(int a, int b)
     {
         return a + b;
