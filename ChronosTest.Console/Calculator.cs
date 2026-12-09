@@ -14,7 +14,7 @@ public class Calculator
 
     public int Add(int a, int b)
     {
-        Console.WriteLine($"Adding {a} and {b}");
+        System.Console.WriteLine($"Adding {a} and {b}");
         return a + b;
     }
 
